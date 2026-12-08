@@ -1,0 +1,6 @@
+{
+  "name": "DinarVoice",
+  "description": "Reads incoming Bahrain bank credit SMS notifications aloud with only the received BHD amount.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

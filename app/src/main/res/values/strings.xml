@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">DinarVoice</string>
+
+    <!-- Permissions & Service -->
+    <string name="notification_channel_name">Bank Voice Monitor</string>
+    <string name="notification_channel_desc">Keeps DinarVoice ready to announce incoming Bahrain bank credit SMS alerts</string>
+    <string name="notification_title">DinarVoice Active</string>
+    <string name="notification_text">Listening for Bahrain bank received amounts</string>
+    <string name="notification_action_stop">Pause</string>
+
+    <!-- Navigation -->
+    <string name="nav_monitor">Monitor</string>
+    <string name="nav_history">Ledger</string>
+    <string name="nav_banks">Banks</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Monitor Screen -->
+    <string name="monitor_headline">Bahrain Credit Announcer</string>
+    <string name="monitor_status_active">Listening Loud &amp; Clear</string>
+    <string name="monitor_status_paused">Voice Reader Paused</string>
+    <string name="monitor_status_permission_needed">SMS Permission Required</string>
+    <string name="monitor_today_total_label">Today\'s Received Credits</string>
+    <string name="monitor_last_announced_label">Last Spoken Credit</string>
+    <string name="monitor_no_credit_yet">Waiting for incoming bank credit SMS</string>
+    <string name="monitor_enable_sms_cta">Grant SMS Permission</string>
+    <string name="monitor_enable_notif_cta">Allow Alert Status</string>
+    <string name="monitor_test_lab_cta">Test Bahrain Bank SMS</string>
+    <string name="monitor_replay_last">Replay Voice</string>
+    <string name="monitor_scan_inbox">Scan Recent SMS</string>
+
+    <!-- Simulator / Test Lab -->
+    <string name="test_lab_title">Bahrain Bank SMS Test Lab</string>
+    <string name="test_lab_subtitle">Verify how DinarVoice speaks only received credits and ignores debits or OTPs.</string>
+    <string name="test_lab_sender_label">Sender ID (e.g. NBB, BBK, BENEFIT)</string>
+    <string name="test_lab_body_label">SMS Message Text</string>
+    <string name="test_lab_run_button">Parse &amp; Speak Now</string>
+
+    <!-- History / Ledger -->
+    <string name="history_title">Received Credits Ledger</string>
+    <string name="history_empty_title">No Credits Logged Yet</string>
+    <string name="history_empty_body">Incoming Bahrain bank deposits, Fawri+, and BenefitPay received amounts will appear here automatically.</string>
+    <string name="history_clear_all">Clear Ledger</string>
+
+    <!-- Banks Screen -->
+    <string name="banks_title">Bahrain Banks &amp; Networks</string>
+    <string name="banks_subtitle">Choose which banks trigger loud voice announcements for received amounts.</string>
+    <string name="banks_select_all">Enable All</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Voice &amp; Alert Settings</string>
+    <string name="settings_speech_format">Spoken Amount Format</string>
+    <string name="settings_speech_lang">Voice Language</string>
+    <string name="settings_volume_boost">Boost Speaker Volume</string>
+    <string name="settings_volume_boost_desc">Temporarily raises media volume when speaking an incoming payment</string>
+    <string name="settings_chime">Play Pre-Alert Chime</string>
+    <string name="settings_chime_desc">Plays a short crisp tone before reading the received amount</string>
+    <string name="settings_repeat_twice">Repeat Amount Twice</string>
+    <string name="settings_repeat_twice_desc">Speaks the received amount two times for noisy shop counters</string>
+    <string name="settings_speech_rate">Speech Speed</string>
+    <string name="settings_test_voice">Test Current Voice</string>
+
+    <!-- Permissions Rationale -->
+    <string name="sms_permission_rationale">DinarVoice needs SMS receive access to detect incoming Bahrain bank credit alerts in real time and read only the received amount aloud. SMS text stays strictly on your device.</string>
+</resources>
